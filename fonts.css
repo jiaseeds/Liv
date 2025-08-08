@@ -1,0 +1,12 @@
+@font-face {
+   font-family: "ABC Arizona Sans Unlicensed Trial Regular";
+   src: url("fonts/ABC Arizona Sans Unlicensed Trial Regular.woff") format("woff"), url("fonts/ABC Arizona Sans Unlicensed Trial Regular.eot") format("embedded-opentype"), url("fonts/ABC Arizona Sans Unlicensed Trial Regular.otf") format("opentype");
+   font-weight: normal;
+   font-style: normal;
+}
+@font-face {
+   font-family: "ABC Arizona Flare Unlicensed Trial Regular";
+   src: url("fonts/ABC Arizona Flare Unlicensed Trial Regular.woff") format("woff"), url("fonts/ABC Arizona Flare Unlicensed Trial Regular.eot") format("embedded-opentype"), url("fonts/ABC Arizona Flare Unlicensed Trial Regular.otf") format("opentype");
+   font-weight: normal;
+   font-style: normal;
+}
